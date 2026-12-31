@@ -1,111 +1,34 @@
-# 👋 Hey, I'm Phantom
-
-### 💻 Web Developer • Builder • AI-assisted Developer
-
-I'm a developer from Germany with a strong focus on **modern web development**.
-
-I enjoy turning ideas into real, usable applications — from small tools to complete web projects.  
-For areas outside my main expertise, I use **AI as a development tool** to explore technologies, solve problems and bring ideas to life faster.
-
-**Web development is where I'm most confident. AI helps me go beyond it.**
-
----
-
-## 🚀 What I Do
-
-### 🌐 Web Development
-
-My strongest area is building modern web applications using technologies like:
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,supabase,git,github" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="bilder/terminal-handy.svg">
+  <img src="bilder/terminal.svg" width="100%" alt="Animiertes Terminal. Aus den Buchstaben des Wortes phantom entsteht ein schwebender Geist, daneben laufen Befehle zu Grünphase, KickTime und dem Vertretungsplan.">
+</picture>
 </p>
 
-I particularly enjoy working on:
+Hi, ich bin Phantom. Die meisten meiner Programme fangen damit an, dass mir selbst etwas fehlt: ein Dock für Windows, ein zweiter Bildschirm fürs Weltraumspiel oder ein Vertretungsplan, der von allein Bescheid sagt.
 
-- Modern & responsive interfaces
-- React / Next.js applications
-- TypeScript projects
-- Backend integrations & APIs
-- Supabase
-- Authentication & databases
-- Deployment & hosting
+## Meine Projekte
 
----
+**[NexShell](https://github.com/Phantom-35/NexShell)** bringt eine Dynamic Island und ein Dock auf Windows 11.
+Fenster fließen beim Minimieren weich ins Dock. C# und WPF, noch in Arbeit.
 
-## 🤖 AI-Assisted Development
+**[KickTime](https://github.com/KicktimeApps/Kicktime2028)** zeigt, welche Spiele der EM 2028 in deine freie Zeit passen.
+Ergebnisse bleiben verdeckt, bis du sie sehen willst. React, TanStack Start und Supabase.
 
-AI is a big part of how I learn and build.
+**[Grünphase](https://github.com/Phantom-35/gruenphase)** sammelt offene Pull Requests aus allen Repos.
+Was grün ist, lässt sich auf einmal mergen. JavaScript ohne Abhängigkeiten, läuft auf Cloudflare.
 
-While **web development is my core strength**, I use AI to work with technologies outside my usual comfort zone — whether that's Python, Java, Linux, APIs or completely new concepts.
+**[VertretungsApp](https://github.com/Phantom-35/VertretungsApp)** zeigt vom Vertretungsplan nur die eigene Klasse.
+Ändert sich etwas, kommt eine Mitteilung aufs Handy. Next.js und TypeScript.
 
-For me, AI isn't a replacement for understanding code.
+**[SC-Dash](https://github.com/Phantom-35/StarCitizen-Dash)** ist ein zweiter Bildschirm für Star Citizen.
+Es liest das Spielprotokoll live mit und braucht dafür nur Python.
 
-It's a **tool to learn faster, experiment more and turn ideas into working projects.**
+**[ETS2-Dashboard](https://github.com/Phantom-35/ETS2-Dashboard)** zeigt Live-Daten aus dem Euro Truck Simulator 2.
+Gebaut mit React, TypeScript und Vite.
 
----
+## Wenn ich nicht programmiere
 
-## 🔥 Featured Project
+Dann fliege ich im Flugsimulator den A320, bin in Star Citizen unterwegs oder schaue Fußball.
 
-### ⚽ KickTime 2026
-
-**KickTime 2026** is a web application built around the **2026 FIFA World Cup**, designed to provide a central place for following the tournament.
-
-🌐 **Live:** [app.kicktime2026.de](https://app.kicktime2026.de)
-
-Built with a focus on a clean interface, useful information and a modern web experience.
-
----
-
-## 🧩 Other Projects
-
-### 📅 DayOS
-A personal productivity and school organization platform combining planning, timetables and reminders.
-
-### 🚛 ETS2 Dashboard
-A telemetry-based dashboard for **Euro Truck Simulator 2**, connecting live game data with a web interface.
-
-### 🐍 Python Projects
-Various tools, utilities and experiments built with Python — often exploring ideas outside my main web-development focus.
-
----
-
-## 🛠️ Tech Stack
-
-**My strongest skills:**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,supabase" />
-</p>
-
-**Also working with:**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,nodejs,git,github,linux" />
-</p>
-
----
-
-## 🎯 What I'm Working Towards
-
-- 🚀 Building larger and more polished applications
-- 🌐 Deepening my web development skills
-- ⚛️ Becoming stronger with React & Next.js
-- 🧠 Learning new technologies through real projects
-- 🤖 Using AI more effectively as a development tool
-- 💡 Turning more ideas into actual products
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Phantom-35&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phantom-35&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
-<p align="center">
-  <b>Build ideas. Learn constantly. Ship projects. 🚀</b>
-</p>
+<sub>Das Terminal oben ist eine einzige SVG-Datei ohne JavaScript. Der Code dazu liegt in [werkstatt/terminal.py](werkstatt/terminal.py).</sub>
