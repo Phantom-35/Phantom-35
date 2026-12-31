@@ -324,6 +324,11 @@ class Strip(Scene):
 
 HELLO = ("Die meisten meiner Programme fangen damit an, dass mir selbst etwas fehlt: ein Dock für Windows, "
          "ein zweiter Bildschirm fürs Weltraumspiel oder ein Vertretungsplan, der von allein Bescheid sagt.")
+KI = ["KI ist für mich Unterstützung beim Entwickeln. Was gebaut wird und wie es funktionieren soll, entscheide ich. "
+      "Blind Code erzeugen lassen reicht mir nicht: Ich will verstehen, wie meine Programme aufgebaut sind, "
+      "teste sie selbst und bessere nach, bis alles stimmt.",
+      "Mit Jarvis habe ich auch einen eigenen Sprachassistenten gebaut. Er läuft auf meinem PC, hört auf "
+      "„Hey Jarvis“ und bedient Programme für mich."]
 HOBBYS = "Im Flugsimulator den A320 fliegen, in Star Citizen unterwegs sein, Fußball schauen."
 
 
@@ -359,7 +364,7 @@ def readme():
         return (f'<picture><source media="(max-width: 600px)" srcset="bilder/{name}-handy.svg">'
                 f'<img src="bilder/{name}.svg" width="100%" align="top" alt="{alt}"></picture>')
     parts = [picture("terminal", "Phantom. Ich baue Web-Apps, Windows-Programme und Webseiten. Im Terminal schwebt ein Geist aus Buchstaben."),
-             picture("ueber", HELLO)]
+             picture("ueber", " ".join([HELLO, *KI]))]
     parts += [f'<a href="https://github.com/{repo}">{picture(file, f"{name}: {about} {tech}.")}</a>' for file, name, repo, about, tech, *_ in PROJECTS]
     parts.append(picture("ende", "Wenn ich nicht programmiere: " + HOBBYS))
     return "<p>" + "".join(parts) + "</p>\n"
@@ -372,6 +377,10 @@ if __name__ == "__main__":
         s = Strip(*fonts, small)
         s.command("cat ueber-mich.txt")
         s.para(HELLO, TEXT)
+        s.command("cat ki.txt")
+        s.para(KI[0], TEXT)
+        s.y += s.lh * .45
+        s.para(KI[1], TEXT)
         s.command("ls -l projekte")
         s.H = 0
         s.y -= 8
